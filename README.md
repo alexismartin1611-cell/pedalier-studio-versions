@@ -14,8 +14,9 @@ irm https://github.com/alexismartin1611-cell/pedalier-studio-versions/releases/l
 Le script lit la dernière version, télécharge le zip, vérifie son empreinte SHA-256, installe l'app dans
 `Documents\Pedalier Studio` (tes réglages sont gardés si elle y est déjà), crée le raccourci du bureau et lance l'app.
 
-Tu préfères le zip ? Dans **Releases**, télécharge `Pedalier-Studio-<version>.zip`, puis clic droit › Propriétés ›
-coche « Débloquer » avant de le dézipper.
+Tu préfères le zip ? Sur [la page de la dernière version](https://github.com/alexismartin1611-cell/pedalier-studio-versions/releases/latest),
+télécharge `Pedalier-Studio-<version>.zip`, puis clic droit › Propriétés › coche « Débloquer » avant de le dézipper
+(sinon, au lancement, « Windows a protégé votre ordinateur » : Informations complémentaires › Exécuter quand même).
 
 ## Mises à jour
 
